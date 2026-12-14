@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.2.23
+
+- Security: Updated build dependencies to address reported vulnerabilities.
+
 ## 0.2.22
 
 - Security: Addressed multiple reported CVE vulnerabilities.
